@@ -1,89 +1,148 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Hobbies</title>
+    <title>Nimra | My Hobbies</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>My Hobbies and Interests</h1>
+<header class="header">
+    <a href="index.html" class="logo">Nimra.</a>
 
     <nav>
         <a href="index.html">Home</a>
-        <a href="hobbies.html">Hobbies</a>
+        <a href="hobbies.html" class="active">Hobbies</a>
         <a href="media.html">Favourite Media</a>
         <a href="contact.html">Contact</a>
     </nav>
 </header>
 
-<section>
-    <h2>My Hobbies</h2>
+<section class="hobbies-hero">
+    <p class="small-heading">A LITTLE ABOUT MYSELF</p>
+    <h1>My Hobbies & <span>Interests</span></h1>
+    <p>Here are some of the things I love doing in my free time.</p>
+</section>
 
-    <h3>Ordered List</h3>
-    <ol>
-        <li>Reading Books</li>
-        <li>Listening to Music</li>
-        <li>Learning Programming</li>
-        <li>Photography</li>
-    </ol>
+<section class="hobby-section">
 
-    <h3>Unordered List</h3>
-    <ul>
-        <li>Watching Movies</li>
-        <li>Using Technology</li>
-        <li>Travelling</li>
-        <li>Cooking</li>
-    </ul>
+    <h2>Things I <span>Enjoy</span> 💜</h2>
 
-    <h2>My Favourite Games</h2>
+    <div class="hobby-grid">
 
-    <h3>Online Game</h3>
-    <p>My favourite online game is Ludo Star. It is an enjoyable multiplayer game.</p>
+        <div class="hobby-card">
+            <div class="card-icon">📚</div>
+            <h3>Reading Books</h3>
+            <p>I enjoy reading books and learning new things.</p>
+        </div>
 
-    <h3>Physical Game</h3>
-    <p>My favourite physical game is Badminton. It is played with a racket and shuttlecock.</p>
+        <div class="hobby-card">
+            <div class="card-icon">🎵</div>
+            <h3>Listening to Music</h3>
+            <p>Music helps me relax and enjoy my free time.</p>
+        </div>
 
-    <h2>My Favourite Activities</h2>
+        <div class="hobby-card">
+            <div class="card-icon">💻</div>
+            <h3>Learning Programming</h3>
+            <p>I like learning about computers and technology.</p>
+        </div>
 
-    <h3>Table 1: Indoor Activities</h3>
-    <table>
-        <tr>
-            <th>Activity</th>
-            <th>Category</th>
-        </tr>
-        <tr>
-            <td>Reading</td>
-            <td>Indoor</td>
-        </tr>
-        <tr>
-            <td>Music</td>
-            <td>Indoor</td>
-        </tr>
-    </table>
+        <div class="hobby-card">
+            <div class="card-icon">📸</div>
+            <h3>Photography</h3>
+            <p>I enjoy capturing beautiful moments and memories.</p>
+        </div>
 
-    <h3>Table 2: Outdoor Activities</h3>
-    <table>
-        <tr>
-            <th>Activity</th>
-            <th>Category</th>
-        </tr>
-        <tr>
-            <td>Badminton</td>
-            <td>Outdoor</td>
-        </tr>
-        <tr>
-            <td>Walking</td>
-            <td>Outdoor</td>
-        </tr>
-    </table>
+        <div class="hobby-card">
+            <div class="card-icon">🎬</div>
+            <h3>Watching Movies</h3>
+            <p>Watching movies is one of my favourite activities.</p>
+        </div>
 
+        <div class="hobby-card">
+            <div class="card-icon">✈️</div>
+            <h3>Travelling</h3>
+            <p>I love exploring new places and experiences.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="hobby-section games-section">
+
+    <h2>My Favourite <span>Games</span> 🎮</h2>
+
+    <div class="hobby-grid">
+
+        <div class="hobby-card">
+            <div class="card-icon">🎲</div>
+            <h3>Ludo Star</h3>
+            <p>My favourite online game is Ludo Star. It is an enjoyable multiplayer game.</p>
+            <span class="game-label">Online Game</span>
+        </div>
+
+        <div class="hobby-card">
+            <div class="card-icon">🏸</div>
+            <h3>Badminton</h3>
+            <p>My favourite physical game is Badminton. It is played with a racket and shuttlecock.</p>
+            <span class="game-label">Physical Game</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="hobby-section">
+
+    <h2>My Favourite <span>Activities</span></h2>
+
+    <div class="activity-tables">
+
+        <div class="activity-card">
+            <h3>🏠 Indoor Activities</h3>
+            <table>
+                <tr>
+                    <th>Activity</th>
+                    <th>Category</th>
+                </tr>
+                <tr>
+                    <td>Reading</td>
+                    <td>Indoor</td>
+                </tr>
+                <tr>
+                    <td>Music</td>
+                    <td>Indoor</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="activity-card">
+            <h3>🌳 Outdoor Activities</h3>
+            <table>
+                <tr>
+                    <th>Activity</th>
+                    <th>Category</th>
+                </tr>
+                <tr>
+                    <td>Badminton</td>
+                    <td>Outdoor</td>
+                </tr>
+                <tr>
+                    <td>Walking</td>
+                    <td>Outdoor</td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
 </section>
 
 <footer>
-    <p>Copyright © 2026 My Portfolio</p>
+    <h3>Nimra.</h3>
+    <p>Thank you for visiting my hobbies page!</p>
+    <p>© 2026 Nimra. All Rights Reserved.</p>
 </footer>
 
 </body>
