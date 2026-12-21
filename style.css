@@ -313,3 +313,146 @@ footer p {
         padding: 45px 7%;
     }
 }
+
+/* Hobbies Page Design */
+
+.hobbies-hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #eee5fa, #faf7ff);
+}
+
+.hobbies-hero h1 {
+    font-size: 38px;
+    color: #49335e;
+    margin-bottom: 12px;
+}
+
+.hobbies-hero h1 span,
+.hobby-section h2 span {
+    color: #976ac1;
+}
+
+.hobbies-hero p:last-child {
+    color: #766a81;
+    font-size: 14px;
+}
+
+.hobby-section {
+    padding: 55px 10%;
+    text-align: center;
+}
+
+.hobby-section h2 {
+    font-size: 29px;
+    color: #49335e;
+    margin-bottom: 30px;
+}
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.hobby-card {
+    background: white;
+    padding: 25px 18px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(90,55,125,0.08);
+    transition: 0.3s;
+}
+
+.hobby-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(90,55,125,0.15);
+}
+
+.hobby-card .card-icon {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.hobby-card h3 {
+    color: #7952a4;
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+.hobby-card p {
+    color: #766a81;
+    font-size: 13px;
+}
+
+.games-section {
+    background: #f0e9f8;
+}
+
+.game-label {
+    display: inline-block;
+    background: #eee5fa;
+    color: #7952a4;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-top: 15px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.activity-tables {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.activity-card {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(90,55,125,0.08);
+}
+
+.activity-card h3 {
+    color: #7952a4;
+    margin-bottom: 15px;
+}
+
+.activity-card table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.activity-card th {
+    background: #7952a4;
+    color: white;
+}
+
+.activity-card td,
+.activity-card th {
+    padding: 12px;
+    border: 1px solid #e5d9f1;
+    font-size: 13px;
+}
+
+.activity-card tr:nth-child(even) {
+    background: #f6f0fc;
+}
+
+@media (max-width: 768px) {
+    .hobbies-hero h1 {
+        font-size: 28px;
+    }
+
+    .hobby-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-tables {
+        grid-template-columns: 1fr;
+    }
+
+    .hobby-section {
+        padding: 40px 7%;
+    }
+}
+
