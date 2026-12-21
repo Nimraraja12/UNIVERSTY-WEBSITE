@@ -1,149 +1,315 @@
 
-/* Media Page Small Layout */
-.media-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
-.social-media,
-.youtube-videos {
-    padding: 10px;
-    min-width: 0;
-}
-
-.media-container img {
-    width: 100%;
-    max-width: 180px;
-    height: 90px;
-    object-fit: cover;
-}
-
-.youtube-videos iframe {
-    width: 100%;
-    height: 110px;
-    border: none;
-}
-/* Contact Page Styling */
-
-form {
-    max-width: 450px;
-    margin: 20px auto;
-    padding: 20px;
-    background-color: white;
-    border: 1px solid #ccc;
-    border-radius: 10px;
-}
-
-form input,
-form textarea {
-    width: 100%;
-    padding: 10px;
-    margin-top: 5px;
-    border: 1px solid #aaa;
-    border-radius: 5px;
+* {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
-form button {
-    background-color: #2c3e50;
-    color: white;
-    padding: 10px 25px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
+html {
+    scroll-behavior: smooth;
 }
 
-form button:hover {
-    background-color: #1abc9c;
-}
-/* Compact Contact Page Overrides */
-.contact-layout {
-    gap: 12px;
-    margin: 12px auto;
-    padding: 0 10px;
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #faf7ff;
+    color: #3f3152;
+    line-height: 1.7;
 }
 
-.card {
-    padding: 12px;
-}
+/* Navigation Bar */
 
-.map-frame {
+.header {
     width: 100%;
-    height: 200px;
-    border: 0;
-    display: block;
-}
-
-.contact-form {
-    gap: 6px;
-}
-
-.contact-form input,
-.contact-form textarea {
-    padding: 6px 8px;
-}
-/* Contact Page */
-
-.contact-container {
-    max-width: 1000px;
-    margin: 30px auto;
-    padding: 20px;
-    display: grid;
-    grid-template-columns: 1fr 1.5fr;
-    gap: 20px;
-}
-
-.contact-info,
-.contact-form,
-.google-form,
-.map-section {
-    background: white;
-    padding: 25px;
-    margin-bottom: 20px;
-    border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-    box-sizing: border-box;
-}
-
-.contact-form form {
+    padding: 18px 8%;
+    background: #ffffff;
     display: flex;
-    flex-direction: column;
-    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 15px rgba(80, 50, 110, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
-.contact-form input,
-.contact-form textarea {
-    padding: 12px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #7952a4;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #57466b;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #986ac2;
+}
+
+/* Home Section */
+
+.hero {
+    min-height: 520px;
+    padding: 80px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background: linear-gradient(135deg, #eee5fa, #faf7ff, #e6d8f5);
+}
+
+.hero-content {
+    max-width: 580px;
+}
+
+.welcome,
+.small-heading {
+    color: #966bc0;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.3;
+    color: #49335e;
+}
+
+.hero h1 span,
+.about h2 span,
+.explore h2 span {
+    color: #976ac1;
+}
+
+.hero h2 {
+    font-size: 22px;
+    color: #795b99;
+    margin: 10px 0;
+}
+
+.intro {
+    color: #6c6079;
     font-size: 15px;
+    margin: 15px 0 25px;
 }
 
-.contact-form button {
-    background: #173b67;
+.btn {
+    display: inline-block;
+    background: #7952a4;
     color: white;
-    padding: 12px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
 }
 
-.google-form,
-.map-section {
-    grid-column: 1 / -1;
+.btn:hover {
+    background: #563576;
+    transform: translateY(-3px);
 }
 
-.google-form iframe,
-.map-section iframe {
-    width: 100%;
-    max-width: 100%;
-    border: none;
-    border-radius: 8px;
+/* Profile Design */
+
+.hero-image {
+    text-align: center;
 }
 
-@media (max-width: 650px) {
-    .contact-container {
+.profile-circle {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #bda0df, #7952a4);
+    border: 10px solid white;
+    box-shadow: 0 10px 30px rgba(90, 55, 125, 0.18);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-circle span {
+    font-size: 100px;
+    color: white;
+    font-weight: 700;
+}
+
+.hero-image p {
+    margin-top: 15px;
+    color: #795b99;
+    font-size: 13px;
+}
+
+/* About Section */
+
+.about {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.about h2,
+.explore h2 {
+    font-size: 32px;
+    color: #49335e;
+    margin-bottom: 30px;
+}
+
+.about-card {
+    background: white;
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(90, 55, 125, 0.08);
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+}
+
+.about-icon {
+    font-size: 40px;
+}
+
+.about-card h3 {
+    color: #7952a4;
+    margin: 10px 0;
+}
+
+.about-card p {
+    color: #6c6079;
+    font-size: 14px;
+}
+
+/* Explore Cards */
+
+.explore {
+    padding: 65px 10%;
+    background: #f0e9f8;
+    text-align: center;
+}
+
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.explore-card {
+    background: white;
+    padding: 28px 20px;
+    border-radius: 16px;
+    text-decoration: none;
+    color: #49335e;
+    box-shadow: 0 5px 20px rgba(90, 55, 125, 0.07);
+    transition: 0.3s;
+}
+
+.explore-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(90, 55, 125, 0.15);
+}
+
+.card-icon {
+    font-size: 38px;
+}
+
+.explore-card h3 {
+    color: #7952a4;
+    margin: 12px 0 5px;
+}
+
+.explore-card p {
+    font-size: 13px;
+    color: #766a81;
+    margin-bottom: 12px;
+}
+
+.explore-card span {
+    color: #9465bd;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Footer */
+
+footer {
+    background: #49335e;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #e4d8f1;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .profile-circle {
+        width: 180px;
+        height: 180px;
+    }
+
+    .profile-circle span {
+        font-size: 75px;
+    }
+
+    .explore-grid {
         grid-template-columns: 1fr;
+    }
+
+    .about,
+    .explore {
+        padding: 45px 7%;
     }
 }
